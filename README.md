@@ -45,4 +45,5 @@ python app.py
 ## Notes
 
 * `.env` is ignored via `.gitignore`
-* `.env.example` shows required variables
+
+
